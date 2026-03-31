@@ -1041,6 +1041,13 @@ A GitHub template for provisioning development environments using Claude Code sl
 
 ---
 
+### Cognitropy Lab
+[![View Repo](https://img.shields.io/badge/View%20Repo-blue?style=flat-square&logo=github)](https://github.com/DaxxSec/cognitropy-lab) ![Agent Workspace](https://img.shields.io/badge/Agent-Workspace-purple?style=flat-square) ![Agent Config](https://img.shields.io/badge/Agent-Config-orange?style=flat-square)
+
+Autonomous workspace factory — a scheduled Claude agent builds one new Agent Workspace Model-compliant workspace daily using a date-seeded entropy engine with 363 domains across 22 categories. Currently at 10 workspaces spanning cybersecurity, automotive, environmental science, aquaculture, RF/SDR, and more. 18.8M unique possible outcomes.
+
+---
+
 ## Documentation & Notes
 
 ### Claude Code Linux Notes
